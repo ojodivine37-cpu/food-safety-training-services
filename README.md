@@ -1,1 +1,3 @@
 # Food Safety Training Services
+
+A comprehensive training management system for food safety education companies. Instructors develop courses specifying topics, duration, and content with draft-to-published workflows. Certification programs define requirements and validity periods, automatically calculating expiry dates when certificates are issued to students. The platform includes compliance training modules for specific regulations like HACCP or FDA requirements with update tracking. Training completion documentation links students to courses with scores and certificate issuance status. Built with compound map keys to associate students with specific certification programs while preventing duplicate certifications through existence checks.
